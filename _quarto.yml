@@ -30,6 +30,24 @@ book:
   sidebar:
     style: "docked"
 
+site-url: "https://shklinkenberg.github.io/Statistical-Inference/"
+
+filters:
+  - cite-this
+
+extensions:
+  cite-this:
+    position: navbar
+    scope: both
+    default-scope: work
+    styles: [apa, chicago, ieee]
+    default-style: apa
+    access-date: build
+    actions: [text, bibtex, download]
+    work:
+      type: book
+      publisher: "University of Amsterdam"
+
 bibliography: RefList.bib
 
 format:
@@ -39,6 +57,7 @@ format:
     toc-location: right
     toc-depth: 4
     css: styleX.css
+    lightbox: true
   # pdf:
   #   documentclass: scrreprt
 

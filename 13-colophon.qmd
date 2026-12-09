@@ -55,6 +55,12 @@ In the 2026 update [Sharon Klinkenberg](https://www.linkedin.com/in/sharonklinke
 
 If you would like to contribute to the book, you can fork the GitHub repository and submit a pull request. The book is written in quarto markdown and compiled using the quarto package. The book is hosted on GitHub pages and the source material is maintained from [his github repository](https://github.com/WdeNooy/Statistical-Inference). If you find any typo's or errors, please submit an issue on the [GitHub repository](https://github.com/ShKlinkenberg/Statistical-Inference/issues).
 
+### How to Cite {-}
+
+If you use this book in your work, please cite it. A citation widget is available on every page of this book — look for the **Cite this** button in the right margin. It allows you to copy a formatted citation in APA style or export a BibTeX entry, for either the whole book or the specific chapter you are reading.
+
+{{< cite-this work >}}
+
 ### License {-}
 
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.

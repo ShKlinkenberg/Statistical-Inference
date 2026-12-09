@@ -7,11 +7,13 @@ list.of.packages <- c("tidyverse",
                       "RColorBrewer", 
                       "ggplot2", 
                       "dplyr", 
-                      "stringr")
+                      "stringr",
+                      "DT",
+                      "cffr")
 
 # Install missing packages
 new.packages <- list.of.packages[!(list.of.packages %in% installed.packages()[,"Package"])]
-if (length(new.packages)) install.packages(new.packages)
+if (length(new.packages)) install.packages(new.packages, repos = "https://cloud.r-project.org")
 
 # Load required libraries
 library(tidyverse)
@@ -22,6 +24,8 @@ library(RColorBrewer)
 library(ggplot2)
 library(dplyr)
 library(stringr)
+library(DT)
+library(cffr)
 
 #General ggplot2 theme
 theme_general <- function() {
