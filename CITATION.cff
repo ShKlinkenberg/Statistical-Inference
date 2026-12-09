@@ -17,7 +17,7 @@ authors:
   - family-names: "Scholz"
     given-names: "Christin"
 # voeg DOI toe zodra je die hebt:
-# doi: 10.xxxx/zenodo.xxxxxxx
+doi: 10.5281/zenodo.25006771
 url: "https://shklinkenberg.github.io/Statistical-Inference/"
 license: "CC-BY-SA-4.0"
 type: book
