@@ -37,10 +37,10 @@ filters:
 
 extensions:
   cite-this:
-    position: margin-sidebar
+    position: navbar
     scope: both
     default-scope: work
-    styles: [apa, bibtex]
+    styles: [apa, chicago, ieee]
     default-style: apa
     access-date: build
     actions: [text, bibtex, download]
@@ -57,6 +57,7 @@ format:
     toc-location: right
     toc-depth: 4
     css: styleX.css
+    lightbox: true
   # pdf:
   #   documentclass: scrreprt
 
